@@ -1,0 +1,38 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+word/       # your venv folder
+venv/
+env/
+
+# Django database
+db.sqlite3
+*.sqlite3
+
+# Django media and static files
+media/
+staticfiles/
+
+# Local settings
+local_settings.py
+*.env
+
+# IDEs
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# CSV or data files (optional)
+# If you don't want CSV files tracked, uncomment this
+# dictionary/data/*.csv
+
